@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Us — She Can Foundation</title>
+  <meta name="description" content="Volunteer with She Can Foundation. Fill out the form to join our mission of empowering young women." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">She<span>Can</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="join.html" class="btn-nav">Join Us</a></li>
+      </ul>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Join Page -->
+  <section class="join-page">
+    <div class="join-container">
+      <div class="join-info">
+        <p class="hero-tag">✨ Be the change</p>
+        <h1>Join Our <span class="highlight">Mission</span></h1>
+        <p class="join-desc">Whether you want to mentor, teach, organise events, or simply spread the word — every bit of support helps a young woman believe in herself.</p>
+        <div class="join-perks">
+          <div class="perk">
+            <span class="perk-icon">🤝</span>
+            <div>
+              <strong>Mentor</strong>
+              <p>Guide students through their learning journey</p>
+            </div>
+          </div>
+          <div class="perk">
+            <span class="perk-icon">📚</span>
+            <div>
+              <strong>Teach</strong>
+              <p>Share your skills and knowledge with others</p>
+            </div>
+          </div>
+          <div class="perk">
+            <span class="perk-icon">📢</span>
+            <div>
+              <strong>Spread the Word</strong>
+              <p>Help us reach more students in need</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="join-form" id="volunteer-form">
+        <h2>Volunteer Sign-Up</h2>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="role">How would you like to help?</label>
+          <select id="role" name="role" required>
+            <option value="" disabled selected>Choose a role</option>
+            <option value="mentor">Mentor</option>
+            <option value="teach">Teach</option>
+            <option value="organise">Organise Events</option>
+            <option value="spread">Spread the Word</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">A little about you (optional)</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us why you'd like to volunteer..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-submit">Submit Application →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">She<span>Can</span></a>
+        <p>Empowering young women through learning and opportunity.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="join.html">Volunteer</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>hello@shecanfoundation.org</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 She Can Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
